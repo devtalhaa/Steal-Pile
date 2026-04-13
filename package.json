@@ -3,11 +3,11 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "concurrently \"npm run dev:next\" \"npm run dev:server\"",
-    "dev:next": "next dev",
-    "dev:server": "cd server && npx ts-node-dev --respawn index.ts",
-    "build": "next build",
-    "start": "next start"
+    "dev": "node init && concurrently \"npm run dev:next\" \"npm run dev:server\"",
+    "dev:next": "node init && next dev",
+    "dev:server": "node init && cd server && npx ts-node-dev --respawn index.ts",
+    "build": "node init && next build",
+    "start": "node init && next start"
   },
   "dependencies": {
     "firebase": "^12.11.0",
